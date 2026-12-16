@@ -49,5 +49,6 @@ if __name__ == "__main__":
     raw = extract()
     clean = transform(raw)
     print(f"raw={len(raw)} clean={len(clean)}")
+    print(clean["store_location"].value_counts().to_string())
     load(clean)
     print(f"public.{TABLE} yazıldı")
